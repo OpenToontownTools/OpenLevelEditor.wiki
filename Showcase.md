@@ -1,4 +1,3 @@
-# Level Editor Showcase
 ### Here are some things the community has created using this tool!
 
 ***
