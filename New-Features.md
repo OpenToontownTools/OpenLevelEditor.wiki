@@ -5,6 +5,7 @@
         * Resizing TK windows no longer crashes
         * Spawning a Toon HQ no longer crashes
         * And a ton of other random crashes are fixed
+    * Utilizes a fully updated, custom, open-sourced [libtoontown/libotp](https://github.com/OpenToontownTools/libtoontown)
 * You now specify which hood storages you want to use with the --hoods argument
 * Control-S can now be used to save (currently only if the engine window is selected)
 * Collision Boundaries can now be displayed using Control-C or within the TAB radial menu
