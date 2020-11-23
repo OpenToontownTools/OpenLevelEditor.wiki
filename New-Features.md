@@ -43,7 +43,7 @@
    * Holiday DNA storages can be added to the zone .json files
    * Accessible with the --holiday launch option (--holiday halloween or --holiday winter)
 * SceneGraph no longer displays zone label objects
-* VisGroup editor nowproperly updates the colors to show the selected visgroup when you make changes
+* VisGroup editor now properly updates the colors to show the selected visgroup when you make changes
 * Compilers
    * libpandadna (--compiler libpandadna)
    * Corporate Clash Beta 1.1.3 and newer (--compiler clash)
