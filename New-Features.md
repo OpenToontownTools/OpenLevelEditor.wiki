@@ -1,4 +1,4 @@
-# Just to recap, here are _most_ of the new features the editor currently has compared to the [only previously released editor](https://github.com/Toonerz/Toontown-Level-Editor) that you could find:
+# Here are _most_ of the new features the editor currently has compared to the [only previously released editor](https://github.com/Toonerz/Toontown-Level-Editor) that you could find:
 * Fully updated to the latest version of Panda3D and Python 3
     * This means you can now load custom props without having to convert them to panda 1.6 compatible bam files
     * Now that it is not a hacky panda3d build, there are many fixes to come with that:
@@ -7,8 +7,10 @@
         * And a ton of other random crashes are fixed
 * You now specify which hood storages you want to use with the --hoods argument
 * Control-S can now be used to save (currently only if the engine window is selected)
-* Collision Boundaries can now be displayed using Control-C
+* Collision Boundaries can now be displayed using Control-C or within the TAB radial menu
 * JSON based modular custom zone management (read [here](https://github.com/OpenToontownTools/TTOpenLevelEditor/releases/tag/1.0.8))
+* Stylefiles layout has been simplified
+   * Each zone is now sorted into their own folder, with the files themselves not including the zone name)
 * Animated Props support (Right Click to change animations)
 * Interactive Props support
 * Animated Buildings support
@@ -28,6 +30,7 @@
 * [Suit Building Previews](https://twitter.com/ttccdrew/status/1329973906195812353?s=20)
    * Shows how cog buildings will look in game (Only applies to the landmark building currently, not the walls)
    * Useful for ensuring walls do not clip through elevators, and to ensure the building is properly against the wall
+   * Toggled using Alt + S, or within the TAB radial menu
 * [Automatic map creation](https://www.youtube.com/watch?v=B9HAfcF4_bE)
    * Renders image and calculates all needed data for $TOONTOWN/src/quest/QuestMapGlobals
    * All done with one press (Shift + F12)
@@ -50,3 +53,5 @@
 * You can now title landmark buildings through the Landmark Buildings tab
    * Previously you had to manually make these changes through the dna file
 * A ton of bug and crash fixes
+* Removed deprecated CVS features
+* Maya Cam is enabled by default
