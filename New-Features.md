@@ -1,4 +1,4 @@
-# Here are _most_ of the new features the editor currently has compared to the [only previously released editor](https://github.com/Toonerz/Toontown-Level-Editor) that you could find:
+# Here are _most_ of the new features the editor currently has compared to the [only previously released editor](https://github.com/LittleToonCat/Toontown-Level-Editor) that you could find:
 * Fully updated to the latest version of Panda3D and Python 3
     * This means you can now load custom props without having to convert them to panda 1.6 compatible bam files
     * Now that it is not a hacky panda3d build, there are many fixes to come with that:
