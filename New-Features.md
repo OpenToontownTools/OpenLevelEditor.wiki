@@ -19,6 +19,8 @@
 * User-friendliness improvements (help dialogs, like the controls dialog under HELP)
 * Debug injector (under advanced)
 * Various UI improvements
+* The Sign tab now displays all values with 4 decimal places for added precision
+* Increased default FOV
 * Building Width can now be adjusted while using maya cam (Shift + Right Click)
 * SceneGraph now displays nodes as their DNAType as opposed to PandaNode
 * The TopLevel node is now a DNAGroup as opposed to a DNANode for consistency between custom levels and Disney's levels
