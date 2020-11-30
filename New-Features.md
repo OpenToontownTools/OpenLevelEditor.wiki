@@ -58,3 +58,4 @@
 * A ton of bug and crash fixes
 * Removed deprecated CVS features
 * Maya Cam is enabled by default
+* Improved Suit Path Creation
