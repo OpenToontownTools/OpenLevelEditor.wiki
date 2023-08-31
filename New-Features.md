@@ -26,11 +26,11 @@
 * The TopLevel node is now a DNAGroup as opposed to a DNANode for consistency between custom levels and Disney's levels
 * Editor includes some higher quality fonts
 * You can pass a DNA file as an argument to load it upon startup 
-    * e.g. `python -m ttle --hoods TT phase_5/dna/toontown_central_2100.dna will load Silly Street upon startup`
+    * e.g. `python -m ttle --hoods TT phase_5/dna/toontown_central_2100.dna` will load Silly Street upon startup
 * All COGHQs now go by their IN-GAME 4 letter abbreviation (e.g. CM is now CBHQ)
 * Holding tab brings up a radial menu with some convenience access to some features
 * Many bug fixes and stability improvements
-* [Suit Building Previews](https://twitter.com/ttccdrew/status/1329973906195812353?s=20)
+* [Suit Building Previews]
    * Shows how cog buildings will look in game (Only applies to the landmark building currently, not the walls)
    * Useful for ensuring walls do not clip through elevators, and to ensure the building is properly against the wall
    * Toggled using Alt + S, or within the TAB radial menu
@@ -59,3 +59,4 @@
 * Removed deprecated CVS features
 * Maya Cam is enabled by default
 * Improved Suit Path Creation
+* A brand new UI is in progress utilizing the Chromium Embedded Framework
