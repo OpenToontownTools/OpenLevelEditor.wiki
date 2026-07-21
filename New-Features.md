@@ -1,11 +1,12 @@
 # Here are _most_ of the new features the editor currently has compared to the [only previously released editor](https://github.com/LittleToonCat/Toontown-Level-Editor) that you could find:
-* Fully updated to the latest version of Panda3D and Python 3
+* Fully updated to the latest(-ish) version of Panda3D and Python 3
     * This means you can now load custom props without having to convert them to panda 1.6 compatible bam files
     * Now that it is not a hacky panda3d build, there are many fixes to come with that:
         * Resizing TK windows no longer crashes
         * Spawning a Toon HQ no longer crashes
         * And a ton of other random crashes are fixed
     * Utilizes a fully updated, custom, open-sourced [libtoontown/libotp](https://github.com/OpenToontownTools/libtoontown)
+* ### _On the imgui branch, we are rewriting the UI entirely_
 * You now specify which hood storages you want to use with the --hoods argument
 * Control-S can now be used to save (currently only if the engine window is selected)
 * Collision Boundaries can now be displayed using Control-C or within the TAB radial menu
@@ -15,7 +16,7 @@
 * Animated Props support (Right Click to change animations)
 * Interactive Props support
 * Animated Buildings support
-* Server unique features support (accessible with --server option. Currently only clash has unique options, like the uncapturable building type)
+* Server unique features support for devs of those servers (accessible with --server option. Most options are useless for the general user.)
 * User-friendliness improvements (help dialogs, like the controls dialog under HELP)
 * Debug injector (under advanced)
 * Various UI improvements
@@ -59,4 +60,3 @@
 * Removed deprecated CVS features
 * Maya Cam is enabled by default
 * Improved Suit Path Creation
-* A brand new UI is in progress utilizing the Chromium Embedded Framework
